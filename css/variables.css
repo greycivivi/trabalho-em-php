@@ -1,0 +1,34 @@
+:root {
+
+    --cor-fundo: #1e1e1e;
+
+    --cor-principal: #520332;
+
+    --cor-campo: #775151;
+
+    --cor-texto: #ffffff;
+
+    --cor-foco: #b98a9f;
+
+    --fonte-principal: Arial, sans-serif;
+
+    --fonte-titulo: "Brush Script MT", "Segoe Script", cursive;
+
+    --tamanho-texto: 0.75rem;
+
+    --tamanho-titulo: clamp(
+        1.4rem,
+        4vw + 0.5rem,
+        1.25rem
+    );
+
+    --espaco-pequeno: 0.75rem;
+
+    --espaco-medio: 1.25rem;
+
+    --espaco-grande: 1.25rem;
+
+    --raio: 0rem;
+
+    --sombra: 0 0.25rem 1rem rgba(0, 0, 0, 0.2);
+}

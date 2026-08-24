@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+}
+
+body {
+    min-height: 100vh;
+
+    background-color: var(--cor-fundo);
+
+    color: var(--cor-texto);
+
+    font-family: var(--fonte-principal);
+
+    overflow-x: hidden;
+}
+
+input,
+button {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+input:focus,
+button:focus,
+a:focus {
+    outline: 2px solid var(--cor-foco);
+    outline-offset: 3px;
+}
